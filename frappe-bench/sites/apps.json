@@ -1,0 +1,31 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "15.74.1"
+    },
+    "erpnext": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "ad45063c76880a443c772a0ea3aa7ab6ca33da3c",
+            "branch": "version-15"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "15.71.1"
+    },
+    "real_estate_crm_app": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "e065d3c43565894377a40c57038010cd9ed43506",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 3,
+        "version": "0.0.1"
+    }
+}

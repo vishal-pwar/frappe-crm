@@ -1,0 +1,21 @@
+*.pyc
+*.swp
+*.swo
+*.log
+*.pid
+*.db
+node_modules/
+env/
+__pycache__/
+sites/*/private/backups
+sites/*/public/backups
+sites/assets
+sites/*/locks
+sites/common_site_config.json
+sites/currentsite.txt
+sites/apps.txt
+sites/applications.json
+sites/*/site_config.json
+
+# database volume
+db

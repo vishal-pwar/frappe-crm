@@ -1,0 +1,23 @@
+{
+ "background_workers": 1,
+ "db_host": "127.0.0.1",
+ "db_port": 3306,
+ "default_site": "realestate.local",
+ "file_watcher_port": 6787,
+ "frappe_user": "vishal",
+ "gunicorn_workers": 25,
+ "live_reload": true,
+ "rebase_on_pull": false,
+ "redis_cache": "redis://127.0.0.1:13000",
+ "redis_queue": "redis://127.0.0.1:11000",
+ "redis_socketio": "redis://127.0.0.1:13000",
+ "restart_supervisor_on_update": false,
+ "restart_systemd_on_update": false,
+ "root_login": "root",
+ "root_password": "root",
+ "serve_default_site": true,
+ "shallow_clone": true,
+ "socketio_port": 9000,
+ "use_redis_auth": false,
+ "webserver_port": 8000
+}
